@@ -4,3 +4,4 @@ CREATE TABLE "users" (
 	"email" varchar(255),
 	CONSTRAINT "users_email_unique" UNIQUE("email")
 );
+
